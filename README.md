@@ -82,6 +82,9 @@ The field-level view. KPI cards show total oil rate, average production efficien
 
 A drill-down page filtered by well. Shows the selected well's metadata (type, cumulative oil, production dates), then three trend charts: oil production vs 14-day rolling average (the gap between these lines is what triggers oil deferment flags), water cut trend, and GOR trend. An exception log table lists every flagged event for that well with its severity score.
 
+## Interactive Dashboard
+[View the live Power BI dashboard here](https://app.powerbi.com/links/gOJO9avpCk?ctid=3eb2e3cc-da37-407d-9ef7-9127f279ec80&pbi_source=linkShare&bookmarkGuid=ffac7ee4-5c9b-4df5-ad39-cac87f3f2b11)
+
 ## How to Reproduce
 
 ### Requirements
