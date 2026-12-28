@@ -1,0 +1,10 @@
+# Raw data (too large for GitHub; download from Equinor)
+data/raw/*.parquet
+
+# Intermediate data files
+data/*.csv
+
+# OS files
+.DS_Store
+__pycache__/
+*.pyc
