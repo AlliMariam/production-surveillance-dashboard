@@ -72,18 +72,13 @@ Each exception receives a weighted severity score based on how far beyond the th
 - Top producer by cumulative output: F-12 (28.8M bbl)
 - Highest severity well (Dec 2015 - Dec 2016 window): F-15D with a severity score of 135.33, driven by sustained oil deferment
 
-## Dashboard Screenshots
-
-> Add your own screenshots here: in Power BI, go to each page in Viewing mode, take a screenshot (Cmd+Shift+4 on Mac), save as `screenshots/page1_asset_overview.png` and `screenshots/page2_well_diagnostics.png`, and uncomment the lines below.
-
-![Page 1: Asset Surveillance Overview](screenshots/page1_asset_overview.png)
-![Page 2: Well Diagnostics](screenshots/page2_well_diagnostics.png)
-
 ### Page 1: Asset Surveillance Overview
+![Page 1: Asset Surveillance Overview](screenshots/page1_asset_overview.png)
 
 The field-level view. KPI cards show total oil rate, average production efficiency, active exception count, and total oil deferred. A production trend chart shows the full field life with oil and water rates. An exception distribution donut shows the split between exception types. The "Wells Requiring Attention" table is sorted by severity score (highest first) with conditional formatting (green to red) so the worst performers are immediately visible.
 
 ### Page 2: Well Diagnostics
+![Page 2: Well Diagnostics](screenshots/page2_well_diagnostics.png)
 
 A drill-down page filtered by well. Shows the selected well's metadata (type, cumulative oil, production dates), then three trend charts: oil production vs 14-day rolling average (the gap between these lines is what triggers oil deferment flags), water cut trend, and GOR trend. An exception log table lists every flagged event for that well with its severity score.
 
