@@ -76,8 +76,8 @@ Each exception receives a weighted severity score based on how far beyond the th
 
 > Add your own screenshots here: in Power BI, go to each page in Viewing mode, take a screenshot (Cmd+Shift+4 on Mac), save as `screenshots/page1_asset_overview.png` and `screenshots/page2_well_diagnostics.png`, and uncomment the lines below.
 
-<!-- ![Page 1: Asset Surveillance Overview](screenshots/page1_asset_overview.png) -->
-<!-- ![Page 2: Well Diagnostics](screenshots/page2_well_diagnostics.png) -->
+![Page 1: Asset Surveillance Overview](screenshots/page1_asset_overview.png)
+![Page 2: Well Diagnostics](screenshots/page2_well_diagnostics.png)
 
 ### Page 1: Asset Surveillance Overview
 
